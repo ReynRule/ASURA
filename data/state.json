@@ -1,6 +1,6 @@
 {
  "player": "DP_ASURA",
- "lastWave": 19013992,
+ "lastWave": 19014004,
  "hours": {
   "2026-11-29T01": {
    "count": 173,
@@ -95,8 +95,8 @@
    "gain": 1120
   },
   "2026-11-30T00": {
-   "count": 3,
-   "gain": 21
+   "count": 5,
+   "gain": 33
   }
  },
  "season": {
@@ -157,5 +157,5 @@
    "total": 58
   }
  ],
- "updated": 1795964445390
+ "updated": 1795964507399
 }
